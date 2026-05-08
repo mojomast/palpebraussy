@@ -1,0 +1,10 @@
+# Rust build output
+target/
+
+# Tournament/build sentinels
+.built
+.failed
+
+# Local editor/OS noise
+*.rs.bk
+.DS_Store
